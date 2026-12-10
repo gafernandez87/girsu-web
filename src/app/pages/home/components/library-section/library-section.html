@@ -11,14 +11,28 @@
     />
 
     <div class="library-grid" id="library-title">
-      @for (group of libraryGroups; track group.title) {
+      @for (group of libraryGroups(); track group.title) {
         <section class="library-group">
           <h3>{{ group.title }}</h3>
-          <div class="library-group__items">
+          <div
+            class="library-group__items"
+            [attr.id]="group.collapsible ? 'provincial-regulations' : null"
+          >
             @for (item of group.items; track item.title) {
               <app-download-card [item]="item" [compact]="true" />
             }
           </div>
+          @if (group.collapsible) {
+            <button
+              class="button button--outline library-group__toggle"
+              type="button"
+              aria-controls="provincial-regulations"
+              [attr.aria-expanded]="provincialExpanded()"
+              (click)="toggleProvincial()"
+            >
+              {{ provincialExpanded() ? 'Ver menos' : 'Ver más' }}
+            </button>
+          }
         </section>
       }
     </div>

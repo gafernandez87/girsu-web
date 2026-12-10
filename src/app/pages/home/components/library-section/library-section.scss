@@ -38,6 +38,17 @@
   gap: 2rem;
 }
 
+.library-group__toggle {
+  border-color: var(--brand-yellow-bright);
+  color: var(--brand-yellow-bright);
+  margin-top: 2rem;
+
+  &:hover {
+    background: var(--brand-yellow-bright);
+    color: var(--brand-blue-900);
+  }
+}
+
 @media (max-width: 64rem) {
   .library-grid {
     grid-template-columns: 1fr;
