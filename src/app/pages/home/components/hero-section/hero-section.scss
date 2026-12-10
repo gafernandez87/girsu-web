@@ -56,11 +56,10 @@
 .hero h1 {
   color: var(--brand-blue-900);
   font-family: var(--font-display);
-  font-size: clamp(3.15rem, min(6.1vw, 10vh), 6.25rem);
+  font-size: clamp(2.9rem, min(5.6vw, 9.2vh), 5.75rem);
   letter-spacing: -0.025em;
   line-height: 1;
   margin: 0;
-  max-width: 10ch;
   text-shadow: 0.035em 0.04em 0 color-mix(in srgb, var(--brand-yellow) 85%, transparent);
   text-wrap: balance;
 
@@ -238,7 +237,7 @@
   }
 
   .hero h1 {
-    font-size: clamp(3rem, min(5vw, 9.5vh), 5rem);
+    font-size: clamp(2.75rem, min(4.6vw, 8.75vh), 4.6rem);
   }
 
   .hero__lead {
