@@ -33,6 +33,27 @@
   </div>
 </section>
 
+<section class="section section--paper" aria-labelledby="screenshots-title">
+  <div class="shell">
+    <app-section-heading id="screenshots-title" title="Conocé la aplicación por dentro" />
+    <div class="app-screenshots">
+      @for (screenshot of screenshots; track screenshot.src) {
+        <figure>
+          <img
+            [src]="screenshot.src"
+            [alt]="screenshot.alt"
+            [width]="screenshot.width"
+            [height]="screenshot.height"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>{{ screenshot.title }}</figcaption>
+        </figure>
+      }
+    </div>
+  </div>
+</section>
+
 <section class="app-features" aria-labelledby="features-title">
   <div class="shell">
     <p class="eyebrow">Cómo se aprende</p>

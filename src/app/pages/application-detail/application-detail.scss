@@ -116,6 +116,46 @@ h1 {
   font-size: 0.72rem;
 }
 
+.app-screenshots {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 2.5rem;
+
+  figure {
+    margin: 0;
+    min-width: 0;
+  }
+
+  img {
+    border: 1px solid var(--color-border);
+    border-radius: 1rem;
+    box-shadow: var(--sticker-shadow);
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+
+  figcaption {
+    color: var(--brand-blue-900);
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 64rem) {
+  .app-screenshots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 35rem) {
+  .app-screenshots {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .app-features {
   background: var(--color-sand);
   padding: clamp(5rem, 10vw, 9rem) 0;
