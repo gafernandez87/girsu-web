@@ -1,12 +1,6 @@
-.presentation-grid {
-  align-items: stretch;
-  display: grid;
-  gap: clamp(2rem, 5vw, 5rem);
-  grid-template-columns: minmax(0, 1.15fr) minmax(18rem, 0.75fr);
-  margin-top: 4rem;
-}
-
 .manifesto {
+  margin-top: 3rem;
+  max-width: 62rem;
   border-left: 0.45rem solid var(--brand-yellow);
   padding-left: clamp(1.4rem, 3vw, 2.5rem);
 
@@ -26,118 +20,9 @@
   margin: 0;
 }
 
-.territory-card {
-  background:
-    radial-gradient(circle at 82% 22%, rgba(255, 213, 0, 0.62), transparent 10rem),
-    radial-gradient(circle at 6% 80%, rgba(0, 41, 107, 0.08), transparent 12rem),
-    linear-gradient(145deg, #f7f0de, #e2f3e6);
-  border: 2px solid color-mix(in srgb, var(--color-ink) 12%, transparent);
-  border-radius: 1.5rem 1.5rem 4.2rem 1.5rem;
-  box-shadow:
-    0 0.65rem 0 var(--brand-green),
-    var(--sticker-shadow);
-  color: var(--color-ink);
-  display: grid;
-  grid-template-rows: auto minmax(12rem, 1fr) auto;
-  min-height: 27rem;
-  overflow: hidden;
-  padding: 1.75rem;
-  position: relative;
-}
-
-.territory-card::before,
-.territory-card::after {
-  border: 1px dashed color-mix(in srgb, var(--color-leaf-500) 38%, transparent);
-  border-radius: 50%;
-  content: '';
-  height: 14rem;
-  pointer-events: none;
-  position: absolute;
-  right: -5rem;
-  top: 2rem;
-  width: 14rem;
-}
-
-.territory-card::after {
-  height: 18rem;
-  right: -7rem;
-  top: 0;
-  width: 18rem;
-}
-
-.territory-card__topline {
-  align-items: center;
-  display: flex;
-  justify-content: space-between;
-  position: relative;
-  z-index: 2;
-}
-
-.territory-card__location {
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.territory-card__location {
-  color: var(--color-text-muted);
-}
-
-.territory-card__map {
-  display: grid;
-  justify-items: center;
-  padding-block: 1.5rem;
-  position: relative;
-  z-index: 1;
-
-  img {
-    display: block;
-    height: auto;
-    max-height: 28rem;
-    max-width: 100%;
-    object-fit: contain;
-    width: 100%;
-  }
-}
-
-.territory-card__content {
-  position: relative;
-  z-index: 2;
-
-  h3 {
-    color: var(--brand-blue-900);
-    font-family: var(--font-display);
-    font-size: clamp(1.35rem, 2.2vw, 1.75rem);
-    letter-spacing: -0.045em;
-    margin: 0;
-  }
-
-  p {
-    color: var(--color-text-muted);
-    font-size: 0.88rem;
-    line-height: 1.55;
-    margin: 0.6rem 0 0;
-  }
-
-  ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    list-style: none;
-    margin: 1rem 0 0;
-    padding: 0;
-  }
-
-  li {
-    background: var(--color-paper);
-    border: 1px solid color-mix(in srgb, var(--color-leaf-700) 24%, transparent);
-    border-radius: 999px;
-    color: var(--color-leaf-900);
-    font-size: 0.64rem;
-    font-weight: 700;
-    padding: 0.4rem 0.65rem;
-  }
+.principles-title {
+  margin: 3rem 0 1rem;
+  font-family: var(--font-display);
 }
 
 .principles {
@@ -146,7 +31,7 @@
   gap: 0;
   grid-template-columns: repeat(3, 1fr);
   list-style: none;
-  margin: 5rem 0 0;
+  margin: 0;
   padding: 0;
 
   li {
@@ -182,10 +67,6 @@
 }
 
 @media (max-width: 48rem) {
-  .presentation-grid {
-    grid-template-columns: 1fr;
-  }
-
   .principles {
     grid-template-columns: 1fr;
   }

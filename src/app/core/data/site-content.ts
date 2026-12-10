@@ -8,124 +8,154 @@ import {
 } from '../models/site-content.model';
 
 export const NAVIGATION: readonly NavigationItem[] = [
-  { label: 'Presentación', fragment: 'presentacion' },
+  { label: 'EA para la GIRSU', fragment: 'presentacion' },
   { label: 'Estrategia', fragment: 'estrategia' },
-  { label: 'Recursos', fragment: 'recursos' },
-  { label: 'Biblioteca', fragment: 'biblioteca' },
+  { label: 'Recursos educativos', fragment: 'recursos' },
+  { label: 'Normativa', fragment: 'biblioteca' },
 ];
 
 export const STRATEGY_DOWNLOADS: readonly DownloadItem[] = [
   {
     title:
       'Estrategia Provincial de Educación Ambiental para la Gestión Integral de Residuos Sólidos Urbanos',
-    description: 'Diagnóstico, objetivos, ejes, acciones, indicadores y mecanismos de monitoreo.',
+    description: 'Diagnóstico, objetivos, ejes, acciones, indicadores y monitoreo.',
     format: 'PDF',
   },
 ];
 
 export const PEDAGOGICAL_RESOURCES: readonly ResourceItem[] = [
   {
-    eyebrow: 'Para el aula',
-    title: 'Manual para docentes',
+    title: 'Manuales para docentes',
     image: {
       src: 'assets/resources/card-1.png',
       alt: 'Jóvenes participando en una actividad de educación ambiental',
     },
     description:
-      'Fundamentos, estrategias pedagógicas, actividades y orientaciones para trabajar la GIRSU en el aula.',
-    tags: ['Docentes', 'Todos los niveles'],
+      'Fundamentos, estrategias pedagógicas, propuestas de actividades para trabajar la gestión de residuos en el aula.',
+    tags: ['Inicial', 'Primario', 'Secundario', 'Superior'],
   },
   {
-    eyebrow: 'Uso cotidiano',
-    title: 'Cartillas prácticas',
+    title: 'Cartillas para docentes',
     image: {
       src: 'assets/resources/card-2.png',
       alt: 'Grupo participando en una jornada de separación de residuos',
     },
     description:
-      'Fichas sintéticas, actividades listas para usar y recursos gráficos para acompañar cada clase.',
-    tags: ['Actividades', 'Imprimible'],
+      'Guías prácticas con actividades, fichas y recursos gráficos para la enseñanza cotidiana.',
+    tags: ['Inicial', 'Primario', 'Secundario'],
   },
   {
     eyebrow: 'Aprender jugando',
     title: 'Kits educativos',
     image: { src: 'assets/resources/card-3.png', alt: 'Mi bitácora de residuos GIRSUMANÍA' },
-    description:
-      'Memotest, cuadernillos, origami, cómic, juego de rol e introducción a biomateriales.',
+    description: 'Juegos, cuadernillos, cómics y materiales didácticos para cada nivel.',
     tags: ['Inicial', 'Primario', 'Secundario'],
   },
   {
     eyebrow: 'Innovación digital',
-    title: 'Aplicación educativa',
+    title: 'Aplicación para estudiantes',
     image: {
       src: 'assets/resources/card-4.png',
       alt: 'Captura del juego Separación en origen de la aplicación educativa',
     },
-    description:
-      'Desafíos interactivos, contenidos sobre separación en origen y un sistema de puntos y ranking.',
-    tags: ['Android', 'Interactivo'],
+    description: 'Juegos, trivias y desafíos sobre separación en origen, con puntos y ranking.',
+    tags: ['Primario', 'Secundario'],
     href: '/aplicacion',
   },
 ];
 
-// Fuente: Feedback videos + productos, VIDEOS - Resumen, columnas G e I.
+// Fuente: Feedback videos + productos, pestaña «1- VIDEOS», columnas G e I.
 export const VIDEOS: readonly VideoItem[] = [
   {
     title: 'Residuos: el problema y la solución',
+    description:
+      'Por qué los residuos son un problema en Jujuy y cómo reducir, reutilizar y reciclar ayuda a resolverlo.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/JqYmOTu97Ns',
   },
   {
     title: 'Lo que tirás, vuelve.',
+    description:
+      'Cómo los residuos afectan el suelo, el agua, el aire y la biodiversidad en las regiones de Jujuy.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/YJEUnz_R77k',
   },
   {
     title: 'El verdadero “costo” de la basura',
+    description:
+      'Qué efectos tiene la basura sobre la salud y actividades económicas como el turismo.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/1PFkIanSFew',
   },
   {
     title: 'El camino de los residuos',
+    description: 'Qué cambió en el recorrido de los residuos en Jujuy con la Ley GIRSU.',
     duration: 'Video breve',
     youtubeUrl: 'https://youtu.be/oRxi7tpuX4E',
   },
   {
     title: 'El camino de los residuos - Parte II',
+    description: 'Cómo las decisiones que tomamos al descartar un residuo influyen en su destino.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/zpVAyO-Znos',
   },
   {
     title: '♫La Regla de las 3 R ♫',
+    description: 'Ejemplos cotidianos para reducir el consumo, reparar objetos y volver a usarlos.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/6i84CucnwAc',
   },
   {
     title: 'Reciclaje en Acción: ¿A dónde va?',
+    description:
+      'Cómo separar los materiales que se pueden recuperar y qué lugar ocupa el compostaje.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/oRZvruQTfuc',
   },
   {
     title: 'Del residuo a la tierra',
+    description: 'Qué residuos orgánicos se pueden compostar y cómo se transforman en abono.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/wSe4qSJvIHU',
   },
   {
     title: 'Cadena de valor: Todos somos parte',
+    description:
+      'El papel de municipios, cooperativas, organizaciones y vecinos en la gestión de residuos.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/RUvXPoo18XU',
   },
   {
     title: 'Todo se transforma: Economía Circular',
+    description: 'Cómo la economía circular aprovecha los materiales y reduce los desechos.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/SvHjG3eMoSA',
   },
   {
     title: 'Experiencia de acción en cooperativas - Donde otros ven basura…',
+    description:
+      'Integrantes de cooperativas cuentan cómo clasifican materiales y qué impacto tiene su trabajo.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/DkB_6n9mYKE',
   },
   {
     title: 'Centro Ambiental Jujuy: El Corazón del sistema',
+    description:
+      'Un recorrido por la planta de clasificación, la de compostaje y el relleno sanitario del Centro Ambiental Jujuy.',
     duration: 'Video breve',
+    youtubeUrl: 'https://youtu.be/VUjH-CnPX7A',
   },
   {
     title: 'El cambio empieza en la escuela',
+    description:
+      'Escuelas jujeñas comparten experiencias de gestión de residuos y consumo responsable.',
     duration: 'Video breve',
     youtubeUrl: 'https://youtu.be/-H0rtREZwFA',
   },
   {
     title: 'El poder de la ciudadanía',
+    description:
+      'Organizaciones de la sociedad civil muestran qué pueden lograr los vecinos cuando trabajan juntos.',
     duration: 'Video breve',
     youtubeUrl: 'https://youtu.be/WIeI0roXnIo',
   },
@@ -149,6 +179,7 @@ export const LIBRARY_GROUPS: readonly LibraryGroup[] = [
         title: 'Ley Yolanda N.º 27.592',
         description: 'Formación integral en ambiente para la función pública.',
         format: 'PDF',
+        href: 'assets/normativa/ley-27592.pdf',
       },
     ],
   },
@@ -156,24 +187,58 @@ export const LIBRARY_GROUPS: readonly LibraryGroup[] = [
     title: 'Normativa provincial',
     items: [
       {
-        title: 'Ley Provincial N.º 6.105',
-        description: 'Educación Ambiental y Decreto Reglamentario N.º 6134-E.',
+        title: 'Ley Provincial N.º 5.954',
+        description:
+          'Gestión Integral de Residuos Sólidos Urbanos. Plan «Pachamama te cuido» y Empresa GIRSU Jujuy S.E.',
         format: 'PDF',
+        href: 'assets/normativa/ley-5954.pdf',
+      },
+      {
+        title: 'Ley Provincial N.º 6.048',
+        description: 'Modificación del artículo 39 de la Ley N.º 5.954.',
+        format: 'PDF',
+        href: 'assets/normativa/ley-6048.pdf',
+      },
+      {
+        title: 'Decreto N.º 6134-E-2022',
+        description: 'Reglamentación de la Ley N.º 6.105 de Educación Ambiental.',
+        format: 'PDF',
+        href: 'assets/normativa/decreto-6134.pdf',
+      },
+      {
+        title: 'Ley Provincial N.º 6.222',
+        description: 'Adhesión de Jujuy a la Ley Yolanda.',
+        format: 'PDF',
+        href: 'assets/normativa/ley-6222.pdf',
+      },
+      {
+        title: 'Ley Provincial N.º 6.316',
+        description: 'Compromiso escolar de cuidado y protección del ambiente (5 de junio).',
+        format: 'PDF',
+        href: 'assets/normativa/ley-6316.pdf',
+      },
+      {
+        title: 'Ley Provincial N.º 6.105',
+        description: 'Ley de Educación Ambiental de Jujuy.',
+        format: 'PDF',
+        href: 'assets/normativa/ley-6105.pdf',
       },
       {
         title: 'Ley Provincial N.º 6.403',
         description: 'Modificatoria de la Ley N.º 5.954 de Gestión Integral de RSU.',
         format: 'PDF',
+        href: 'assets/normativa/ley-6403.pdf',
       },
     ],
   },
   {
-    title: 'Consulta pública',
+    title: 'Planes y programas provinciales',
     items: [
       {
-        title: 'Plan Provincial de Educación Ambiental',
+        title: 'Plan Provincial de Educación Ambiental para el Sistema Educativo de Jujuy',
         description: 'Plan de acción para la provincia de Jujuy.',
         format: 'PDF',
+        href: 'assets/normativa/plan-provincial.pdf',
       },
       {
         title: 'Programa Escuelas Sustentables',

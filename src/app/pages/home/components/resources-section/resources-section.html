@@ -5,13 +5,17 @@
 >
   <div class="shell">
     <app-section-heading
-      title="Materiales para aprender haciendo"
-      description="Recursos pensados para docentes y estudiantes, organizados para encontrar rápido qué usar en cada contexto."
+      title="Recursos para enseñar y aprender"
+      description="Herramientas de apoyo para docentes, estudiantes y la comunidad en general, disponibles para usar, imprimir o compartir."
     />
 
     <div class="resource-grid" id="resources-title">
       @for (resource of resources; track resource.title; let index = $index) {
-        <article class="resource-card" [class.resource-card--featured]="index === 3" [class.resource-card--manual-fix]="index === 2">
+        <article
+          class="resource-card"
+          [class.resource-card--featured]="index === 3"
+          [class.resource-card--manual-fix]="index === 2"
+        >
           <div class="resource-card__visual">
             <img
               [src]="resource.image.src"
@@ -21,7 +25,9 @@
             />
           </div>
           <div class="resource-card__body">
-            <span class="resource-card__category">{{ resource.eyebrow }}</span>
+            @if (resource.eyebrow) {
+              <span class="resource-card__category">{{ resource.eyebrow }}</span>
+            }
             <h3>{{ resource.title }}</h3>
             <p>{{ resource.description }}</p>
             <ul aria-label="Categorías">
@@ -33,7 +39,7 @@
               <a [routerLink]="resource.href"
                 >Conocer la aplicación <span aria-hidden="true">→</span></a
               >
-            } @else {
+            } @else if (index !== 0) {
               <span class="resource-card__pending">Material próximamente</span>
             }
           </div>

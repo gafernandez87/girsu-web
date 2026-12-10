@@ -5,35 +5,48 @@
 >
   <div class="shell">
     <app-section-heading
-      title="Una hoja de ruta común para todo Jujuy"
-      description="Diagnóstico, objetivos, acciones e indicadores reunidos en una política educativa ambiental con enfoque participativo."
+      id="strategy-title"
+      title="Una hoja de ruta común para Jujuy"
+      description="Una estrategia con horizonte 2026-2030, organizada en cuatro ejes complementarios y construida de manera participativa."
     />
 
     <div class="strategy-layout">
-      <div class="strategy-story" id="strategy-title">
-        <div class="strategy-step">
-          <span>1</span>
-          <div>
-            <strong>Escuchar</strong>
-            <p>Talleres y diagnóstico en territorio.</p>
+      <div class="strategy-illustrations">
+        <img
+          class="strategy-diagram"
+          src="assets/estrategia/ejes-y-principios.png"
+          width="864"
+          height="826"
+          loading="lazy"
+          alt="Cuatro ejes: educación formal, educación no formal, sensibilización y comunicación, y articulación interinstitucional. Los atraviesan la mirada integral, la transversalidad, el anclaje territorial y la sostenibilidad. Los principios son el derecho a un ambiente sano, el respeto por la diversidad y el pensamiento crítico y creativo."
+        />
+        <article class="territory-card">
+          <div class="territory-card__topline">
+            <span class="territory-card__location">Jujuy · Argentina</span>
           </div>
-        </div>
-        <div class="strategy-step">
-          <span>2</span>
-          <div>
-            <strong>Planificar</strong>
-            <p>Ejes, objetivos y acciones medibles.</p>
-          </div>
-        </div>
-        <div class="strategy-step">
-          <span>3</span>
-          <div>
-            <strong>Transformar</strong>
-            <p>Seguimiento, aprendizaje y mejora continua.</p>
-          </div>
-        </div>
-      </div>
 
+          <div class="territory-card__map">
+            <img
+              src="assets/maps/argentina-jujuy.svg"
+              alt="Mapa de Argentina con la provincia de Jujuy destacada en amarillo en el noroeste"
+              width="321"
+              height="588"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+
+          <div class="territory-card__content">
+            <h3>Una estrategia con identidad jujeña</h3>
+            <p>Diseñada con las comunidades y conectada con cada realidad local.</p>
+            <ul aria-label="Enfoques de la estrategia">
+              <li>Intercultural</li>
+              <li>Accesible</li>
+              <li>Participativa</li>
+            </ul>
+          </div>
+        </article>
+      </div>
       <div class="strategy-downloads" aria-label="Documentos de la estrategia">
         @for (download of strategyDownloads; track download.title) {
           <app-download-card [item]="download" />
@@ -41,11 +54,30 @@
       </div>
     </div>
 
-    <aside class="workshops-callout">
-      <span class="workshops-callout__number">+ territorio</span>
+    <dl class="strategy-principles">
       <div>
-        <p class="eyebrow">Talleres participativos</p>
-        <h3>La estrategia se construyó cerca de las comunidades.</h3>
+        <dt>Participativa</dt>
+        <dd>Construida con aportes de la comunidad.</dd>
+      </div>
+      <div>
+        <dt>Transformadora</dt>
+        <dd>Convierte desafíos en oportunidades para aprender y actuar.</dd>
+      </div>
+      <div>
+        <dt>Territorial</dt>
+        <dd>
+          Parte de la realidad local y valoriza los saberes de cada territorio. Reconoce las
+          particularidades del contexto urbano, periurbano, de la Quebrada y de la Yungas.
+        </dd>
+      </div>
+    </dl>
+
+    <aside class="workshops-callout">
+      <div>
+        <p class="eyebrow">Talleres participativos para la elaboración de la Estrategia</p>
+        <h3>
+          Una Estrategia construida junto a quienes ya trabajan por la gestión de residuos en Jujuy.
+        </h3>
       </div>
       <app-photo-slider [images]="workshopPhotos" label="Fotos de los talleres participativos" />
     </aside>

@@ -12,7 +12,7 @@ export interface DownloadItem {
 
 export interface ResourceItem {
   readonly image: { readonly src: string; readonly alt: string };
-  readonly eyebrow: string;
+  readonly eyebrow?: string;
   readonly title: string;
   readonly description: string;
   readonly tags: readonly string[];
@@ -25,6 +25,7 @@ export interface LibraryGroup {
 }
 
 export interface VideoItem {
+  readonly description: string;
   readonly title: string;
   readonly duration: string;
   readonly youtubeUrl?: string;

@@ -2,9 +2,9 @@
   <div class="video-section__heading">
     <div>
       <p class="eyebrow">Galería multimedia</p>
-      <h3>Microspots audiovisuales</h3>
+      <h3>Para seguir aprendiendo</h3>
     </div>
-    <p>Historias breves para mirar, compartir y conversar.</p>
+    <p>Videos breves para mirar, compartir y conversar.</p>
   </div>
 
   <div id="video-gallery" class="video-grid">
@@ -35,6 +35,7 @@
         <div>
           <span>{{ video.duration }}</span>
           <h4>{{ video.title }}</h4>
+          <p>{{ video.description }}</p>
           @if (video.youtubeUrl) {
             <a
               class="video-card__link"
