@@ -1,4 +1,13 @@
+:host {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
 .site-header {
+  display: grid;
+  min-height: var(--header-height);
   background:
     radial-gradient(circle at 14% 20%, rgba(0, 41, 107, 0.035) 0 1px, transparent 1.2px),
     color-mix(in srgb, var(--color-paper) 94%, transparent);
@@ -6,9 +15,6 @@
     16px 16px,
     auto;
   border-bottom: 2px solid color-mix(in srgb, var(--color-ink) 10%, transparent);
-  position: sticky;
-  top: 0;
-  z-index: 50;
 }
 
 @supports (backdrop-filter: blur(1rem)) {
@@ -21,7 +27,6 @@
   align-items: center;
   display: flex;
   justify-content: space-between;
-  min-height: 5rem;
 }
 
 .brand {

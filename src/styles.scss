@@ -34,6 +34,7 @@
   --font-display: var(--font-brand);
   --font-accent: var(--font-brand);
   --font-size-section-title: clamp(2rem, 4.5vw, 4rem);
+  --header-height: calc(5rem + 2px);
   --shell-width: 76rem;
   --shell-gutter: clamp(1.2rem, 4vw, 2.5rem);
   --sticker-shadow: 0 1rem 2.4rem rgba(0, 41, 107, 0.13);
@@ -103,7 +104,7 @@ button:disabled {
 }
 
 .anchor-section {
-  scroll-margin-top: 5rem;
+  scroll-margin-top: var(--header-height);
 }
 
 .eyebrow {
@@ -117,6 +118,18 @@ button:disabled {
 
 .section {
   padding: clamp(5rem, 10vw, 9rem) 0;
+}
+
+@media (width > 64rem) {
+  .section.anchor-section {
+    --section-gap: clamp(1rem, 3svh, 2.5rem);
+    --font-size-section-title: clamp(2rem, min(4vw, 5.5svh), 4rem);
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    min-height: calc(100svh - var(--header-height));
+    padding-block: var(--section-gap);
+  }
 }
 
 .section--paper {

@@ -10,7 +10,7 @@
     18px 18px,
     auto;
   display: grid;
-  min-height: max(38rem, calc(100svh - 5rem));
+  min-height: calc(100svh - var(--header-height));
   overflow: hidden;
   padding: clamp(2rem, 5vh, 4.25rem) 0;
   position: relative;
@@ -232,7 +232,6 @@
 
 @media (min-width: 48.01rem) and (max-height: 48rem) {
   .hero {
-    min-height: 34rem;
     padding-block: 1.5rem;
   }
 

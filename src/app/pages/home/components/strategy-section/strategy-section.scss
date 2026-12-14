@@ -1,7 +1,7 @@
 .strategy-layout {
   display: grid;
   gap: 1.5rem;
-  margin-top: 4rem;
+  margin-top: var(--section-gap, 4rem);
 }
 
 .strategy-illustrations {
@@ -191,5 +191,34 @@
   dd {
     margin: 0.4rem 0 0;
     line-height: 1.5;
+  }
+}
+
+@media (width > 64rem) {
+  .strategy-diagram {
+    max-height: clamp(20rem, 50svh, 33rem);
+    object-fit: contain;
+  }
+
+  .territory-card {
+    min-height: 0;
+    grid-template-columns: 34% 1fr;
+    grid-template-rows: auto 1fr;
+    column-gap: 1.5rem;
+    padding: var(--section-gap);
+  }
+
+  .territory-card__map {
+    grid-row: 1 / -1;
+    padding: 0;
+    align-items: center;
+
+    img {
+      max-height: 42svh;
+    }
+  }
+
+  .territory-card__content {
+    align-self: center;
   }
 }

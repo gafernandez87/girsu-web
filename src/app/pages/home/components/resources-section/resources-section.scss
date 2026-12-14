@@ -9,7 +9,7 @@
   display: grid;
   gap: 1.5rem;
   grid-template-columns: repeat(2, 1fr);
-  margin-top: 4rem;
+  margin-top: var(--section-gap, 4rem);
 }
 
 .resource-card {
@@ -196,6 +196,44 @@
 
     h3 {
       font-size: 1.2rem;
+    }
+  }
+}
+
+@media (width > 64rem) {
+  .resource-grid {
+    gap: 1rem;
+  }
+
+  .resource-card {
+    min-height: 0;
+    grid-template-columns: 30% minmax(0, 1fr);
+  }
+
+  .resource-card__category {
+    margin-bottom: 0.5rem;
+    padding-block: 0.25rem;
+  }
+
+  .resource-card__body {
+    padding: clamp(0.875rem, 2svh, 1.75rem) 1rem;
+
+    h3 {
+      font-size: clamp(1.35rem, 3svh, 1.85rem);
+      line-height: 1.15;
+    }
+
+    > p {
+      line-height: 1.4;
+      margin-top: 0.4rem;
+    }
+
+    ul {
+      margin-block: 0.6rem;
+    }
+
+    li {
+      padding: 0.25rem 0.5rem;
     }
   }
 }
