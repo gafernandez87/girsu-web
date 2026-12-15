@@ -169,11 +169,13 @@ export const LIBRARY_GROUPS: readonly LibraryGroup[] = [
         title: 'Ley N.º 27.621',
         description: 'Ley para la implementación de la Educación Ambiental Integral.',
         format: 'PDF',
+        href: 'assets/normativa/ley-27621.pdf',
       },
       {
         title: 'Ley Nacional de Educación N.º 26.206',
         description: 'Marco normativo del sistema educativo nacional.',
         format: 'PDF',
+        href: 'assets/normativa/ley-26206.pdf',
       },
       {
         title: 'Ley Yolanda N.º 27.592',
@@ -239,11 +241,6 @@ export const LIBRARY_GROUPS: readonly LibraryGroup[] = [
         description: 'Plan de acción para la provincia de Jujuy.',
         format: 'PDF',
         href: 'assets/normativa/plan-provincial.pdf',
-      },
-      {
-        title: 'Programa Escuelas Sustentables',
-        description: 'Lineamientos y herramientas para comunidades educativas.',
-        format: 'PDF',
       },
     ],
   },

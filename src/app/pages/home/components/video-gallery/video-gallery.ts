@@ -12,9 +12,16 @@ export class VideoGallery {
   private readonly videos = VIDEOS.map((video) => {
     const url = video.youtubeUrl ? new URL(video.youtubeUrl) : undefined;
     const videoId = url?.searchParams.get('v') || url?.pathname.split('/').filter(Boolean).at(-1);
+    const baseUrl = videoId ? `https://i.ytimg.com/vi/${videoId}` : undefined;
+    const thumbnailUrl = signal(baseUrl && `${baseUrl}/maxresdefault.jpg`);
     return {
       ...video,
-      thumbnailUrl: videoId ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg` : undefined,
+      thumbnailUrl,
+      onThumbnailError: () => {
+        thumbnailUrl.update((url) =>
+          url?.endsWith('/maxresdefault.jpg') ? `${baseUrl}/hqdefault.jpg` : undefined,
+        );
+      },
     };
   });
   protected readonly videoGalleryExpanded = signal(false);

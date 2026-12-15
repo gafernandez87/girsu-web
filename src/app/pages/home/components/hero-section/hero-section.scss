@@ -96,132 +96,18 @@
 }
 
 .hero-visual {
-  aspect-ratio: 1;
-  margin-inline: auto;
-  max-width: min(29rem, 58vh);
-  position: relative;
-  width: 100%;
-}
-
-.hero-visual__center {
-  align-items: center;
-  background:
-    radial-gradient(circle at 69% 24%, var(--brand-yellow-bright) 0 1.85rem, transparent 1.9rem),
-    var(--color-leaf-900);
-  border: 0.75rem solid var(--color-paper);
-  border-radius: 45% 55% 47% 53% / 46% 42% 58% 54%;
+  border: 0.55rem solid var(--color-paper);
+  border-radius: 2rem;
   box-shadow:
     0 0 0 0.18rem var(--brand-green),
     0 0.8rem 0 var(--brand-blue-900),
     0 2rem 5rem rgba(0, 41, 107, 0.22);
-  color: var(--color-paper);
-  display: flex;
-  flex-direction: column;
-  inset: 17%;
-  justify-content: center;
-  position: absolute;
-  transform: rotate(4deg);
-
-  &::before {
-    border: 0.18rem solid color-mix(in srgb, var(--color-paper) 80%, transparent);
-    border-left-color: transparent;
-    border-radius: 50%;
-    content: '';
-    height: 5.5rem;
-    position: absolute;
-    right: 24%;
-    top: 26%;
-    transform: rotate(-18deg);
-    width: 7rem;
-  }
-
-  svg {
-    fill: none;
-    height: 5.5rem;
-    stroke: var(--brand-yellow-bright);
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    stroke-width: 4;
-    width: 5.5rem;
-  }
-
-  strong {
-    font-family: var(--font-display);
-    font-size: clamp(1.4rem, 3vw, 2.2rem);
-    letter-spacing: -0.05em;
-    line-height: 0.95;
-    text-shadow: 0.05em 0.05em 0 var(--brand-blue-900);
-  }
-
-  span {
-    color: var(--color-mint);
-    font-size: 0.8rem;
-  }
-}
-
-.hero-visual__orbit {
-  border: 1px dashed var(--color-leaf-500);
-  border-radius: 50%;
-  position: absolute;
-}
-
-.hero-visual__orbit--one {
-  inset: 5%;
-  transform: rotate(-12deg);
-}
-
-.hero-visual__orbit--two {
-  inset: 11%;
-  transform: rotate(18deg);
-}
-
-.hero-visual__tag {
-  background: var(--color-paper);
-  border: 2px solid var(--color-paper);
-  border-radius: 999px;
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--color-ink) 12%, transparent),
-    0 0.35rem 0 var(--brand-blue-900),
-    0 1rem 2.2rem rgba(0, 41, 107, 0.12);
-  color: var(--color-leaf-900);
-  font-size: 0.78rem;
-  font-weight: 800;
-  padding: 0.75rem 1.15rem;
-  position: absolute;
-}
-
-.hero-visual__tag--top {
-  left: 13%;
-  top: 8%;
-  transform: rotate(-8deg);
-}
-
-.hero-visual__tag--right {
-  right: 0;
-  top: 48%;
-  transform: rotate(6deg);
-}
-
-.hero-visual__tag--bottom {
-  bottom: 8%;
-  left: 16%;
-  transform: rotate(4deg);
-}
-
-.hero-visual__bolt {
-  color: var(--brand-yellow);
-  font-family: var(--font-display);
-  font-size: clamp(4rem, 9vw, 7rem);
-  line-height: 1;
-  position: absolute;
-  right: 9%;
-  text-shadow:
-    0.055em 0 var(--brand-green),
-    -0.055em 0 var(--brand-green),
-    0 0.055em var(--brand-green),
-    0 -0.055em var(--brand-green);
-  top: 19%;
-  transform: rotate(-3deg);
+  display: block;
+  height: auto;
+  margin-inline: auto;
+  max-width: min(29rem, 58vh);
+  min-width: 0;
+  width: 100%;
 }
 
 @media (max-width: 64rem) {

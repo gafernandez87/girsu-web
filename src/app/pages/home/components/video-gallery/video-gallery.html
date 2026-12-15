@@ -10,7 +10,7 @@
   <div id="video-gallery" class="video-grid">
     @for (video of visibleVideos(); track video) {
       <article class="video-card">
-        @if (video.youtubeUrl && video.thumbnailUrl) {
+        @if (video.youtubeUrl) {
           <a
             class="video-card__thumbnail"
             [href]="video.youtubeUrl"
@@ -18,14 +18,21 @@
             rel="noopener noreferrer"
             [attr.aria-label]="'Ver ' + video.title + ' en YouTube (abre en otra pestaña)'"
           >
-            <img
-              [src]="video.thumbnailUrl"
-              alt=""
-              width="480"
-              height="360"
-              loading="lazy"
-              decoding="async"
-            />
+            @if (video.thumbnailUrl(); as thumbnailUrl) {
+              <img
+                [src]="thumbnailUrl"
+                (error)="video.onThumbnailError()"
+                alt=""
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async"
+              />
+            } @else {
+              <div class="video-card__placeholder">
+                <span class="video-card__play" aria-hidden="true">▶</span>
+              </div>
+            }
           </a>
         } @else {
           <div class="video-card__placeholder">
